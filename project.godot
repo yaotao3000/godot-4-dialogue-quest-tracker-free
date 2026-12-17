@@ -1,0 +1,15 @@
+config_version=5
+
+[application]
+
+config/name="RPG Dialogue Box & Quest Tracker Starter"
+config/description="Standalone MIT Godot 4.6 starter featuring a data-driven branching RPG dialogue box with typewriter effect and a live Quest Tracker HUD."
+run/main_scene="res://scenes/DialogueQuestDemo.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.png"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
